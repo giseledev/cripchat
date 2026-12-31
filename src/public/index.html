@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CripCHAT</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="topbar">CripCHAT</div>
+
+    <div class="main-content">
+        <div id="tela-inicial">
+            <h1>A IA de criptografia</h1>
+
+            <div class="input-bar">
+                <input type="text" id="mensagem" placeholder="Digite uma mensagem">
+                <button onclick="enviarMensagem()" class="btn-enviar" data-tooltip="Enviar mensagem" aria-label="Enviar mensagem">➤</button>
+                <button onclick="criptografar()" class="btn-criptografar" data-tooltip="Criptografar conversa" aria-label="Criptografar conversa">🔒</button>
+            </div>
+
+            <div class="sugestoes">
+                <div class="sugestao">Sou o CripCHAT</div>
+                <div class="sugestao">Estou aqui para te ajudar a estudar sobre criptografia e o AES!</div>
+                <div class="sugestao">Manda a sua pergunta</div>
+            </div>
+        </div>
+
+        <div id="chat" class="escondido"></div>
+    </div>
+
+    <div id="input-fixo" class="input-bar escondido">
+        <input type="text" id="mensagem2" placeholder="Digite uma mensagem">
+        <button onclick="enviarMensagem()" class="btn-enviar" data-tooltip="Enviar mensagem" aria-label="Enviar mensagem">➤</button>
+        <button onclick="criptografar()" class="btn-criptografar" data-tooltip="Criptografar conversa" aria-label="Criptografar conversa">🔒</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

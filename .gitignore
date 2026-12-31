@@ -1,0 +1,4 @@
+#ARQUIVOS A SEREM IGNORADOS:
+.env
+node_modules
+AES_KEY=minhachavesecret
